@@ -1,3 +1,11 @@
+[English](./README.en.md)
+
+<!-- codex-github-rules:bilingual-summary -->
+> **中文简介**：基于 OpenLayers 的位置安全预警毕业设计 WebGIS，与 TestGeoPosition 安卓端配合使用
+>
+> **English summary**: An OpenLayers-based location safety warning WebGIS graduation project paired with the TestGeoPosition Android app
+
+---
 # 改进版：
 ## https://github.com/CHENJIAMIAN/WebGIS-PositionWarning
 
